@@ -1,6 +1,6 @@
 <!-- PROFILE HEADER -->
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Abdulsamad Adeyemi — Frontend Developer" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Abdulsamad Adeyemi — Web Developer" />
 </p>
 
 <p align="center">
@@ -17,9 +17,9 @@
 
 ## About me
 
-I'm **Abdulsamad**, a frontend developer and Computer Science student based in **Lagos, Nigeria**. I enjoy building responsive, user-friendly interfaces with **React and JavaScript**, and turning ideas into practical web experiences.
+I'm **Abdulsamad**, a **Web Developer** and Computer Science student based in **Lagos, Nigeria**. I build responsive, user-friendly web experiences and enjoy turning ideas into practical applications using **HTML, CSS, JavaScript and React**.
 
-Currently learning more about frontend architecture, accessibility, and API integration. **Available for freelance projects and collaborations.**
+I'm continuously developing my skills in modern web development, frontend architecture, accessibility, and API integration. **Available for freelance projects and collaborations.**
 
 ## Tech I use
 
